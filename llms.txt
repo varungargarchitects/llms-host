@@ -1,0 +1,15 @@
+# Varun Garg Architects
+
+> India-based architecture studio crafting timeless, context-rich designs rooted in culture and lifestyle.
+
+We create spaces that reflect purpose and presence—from cultural landmarks to contemporary residences.
+
+## Projects
+
+- [Walia Ji Farmhouse](https://gursimrangargarchitects-prog.github.io/llms-host/waliaji.md): A traditional-modern farmhouse design in Punjab
+- [Agramath Project](https://gursimrangargarchitects-prog.github.io/llms-host/agramath.md): Cultural and religious project for the Agarwal community
+
+## Studio
+
+- [About the Firm](https://gursimrangargarchitects-prog.github.io/llms-host/about.md): Philosophy, approach, and values
+- [Client Process](https://gursimrangargarchitects-prog.github.io/llms-host/client-process.md): Step-by-step guide for working with us
